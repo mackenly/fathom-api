@@ -41,6 +41,10 @@ jobs:
       - name: Run tests
         run: npm run test
 
+      # Build before tagging so a broken build can't leave a partial release
+      - name: Build
+        run: npm run build
+
       - name: Bump version and update jsr.json
         id: bump_version
         run: |
