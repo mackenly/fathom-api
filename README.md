@@ -16,6 +16,7 @@ A fully-typed unofficial TypeScript SDK for interacting with the [Fathom Analyti
 ## Installation
 
 Use your favorite package manager and registry ([npm](https://www.npmjs.com/package/@mackenly/fathom-api), [jsr](https://jsr.io/@mackenly/fathom-api), and [GitHub Packages](https://github.com/users/mackenly/packages/npm/package/fathom-api)) to install the package:
+
 ```bash
 npm install @mackenly/fathom-api
 ```
@@ -34,7 +35,6 @@ import * as fathom_api from "jsr:@mackenly/fathom-api";
 ```bash
 bun add @mackenly/fathom-api
 ```
-
 
 ## Quick Start
 
@@ -234,6 +234,7 @@ const allSites = await fathom.api.getAllSites();
 If you're using this browser in frontend code or other applications where you might want to not include your API key, you can create a server-side request proxy to forward requests to the Fathom API, validate incoming API keys, and add your Fathom API key for the actual request to Fathom. Here's an example:
 
 In your client side code:
+
 ```typescript
 const fathom = new FathomApi({
 	token: "temp_token",
@@ -242,6 +243,7 @@ const fathom = new FathomApi({
 ```
 
 A Cloudflare Worker:
+
 ```typescript
 export default {
 	async fetch(request) {
@@ -272,6 +274,7 @@ export default {
 ## Compatibility
 
 This library is tested for compatibility with:
+
 - Node.js 18+
 - Modern browsers (Chrome, Firefox, Safari, Edge)
 - Cloudflare Workers
