@@ -1,6 +1,6 @@
 {
 	"name": "@mackenly/fathom-api",
-	"version": "0.0.23",
+	"version": "0.0.25",
 	"description": "Typescript wrapper around Fathom Analytics API",
 	"main": "dist/index.js",
 	"module": "dist/index.mjs",
@@ -37,7 +37,7 @@
 		"@vitest/coverage-v8": "^5.1.0",
 		"msw": "^3.0.3",
 		"tsup": "^9.0.0",
-		"typescript": "^5.9.3",
+		"typescript": "^7.0.2",
 		"vitest": "^5.1.0"
 	},
 	"dependencies": {
