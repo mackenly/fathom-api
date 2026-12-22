@@ -54,6 +54,8 @@ jobs:
           # Now update jsr.json with the new version from package.json
           new_version=$(jq -r '.version' package.json)
           jq --arg new_version "$new_version" '.version = $new_version' jsr.json > jsr.tmp && mv jsr.tmp jsr.json
+          # jq reformats the file, so restore Biome's formatting or lint fails on the next CI run
+          npx biome format --write jsr.json
 
           # Commit all changes and push with tag
           git add package.json jsr.json
